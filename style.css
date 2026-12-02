@@ -28,5 +28,5 @@ body{
 		)
 	;
 	grid-template-rows: 1fr;
-	gap:1rem;
+	gap:2rem;
 }
