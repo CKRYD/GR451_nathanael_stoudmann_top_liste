@@ -17,37 +17,88 @@
 		body{
 			font-family: "Jura", sans-serif;
 			text-transform: uppercase;
-			max-width: 13rem;
+			max-width: 16rem;
 			margin:auto;
-			color: rgb(251, 145, 69);
-			
-			background-color: black;
+			background-color: rgb(14, 14, 14);
 			
 		}
 		h1{
+			animation: colorLoop 5s ease-in-out infinite;
 			margin:2.2rem;
-			margin-bottom:4rem;
-			margin-top: 5rem;
 			font-weight: 100;
-			border: 1rem;
-			border-color: rgb(61, 143, 214);
-			background-color: rgb(251, 145, 69);
-			padding: 0.55rem;
-			color: rgb(0, 0, 0);
-			border-radius: 0.4rem;
-			
-		
+			color: rgb(156, 76, 231);
+			 text-shadow:
+    		0 0 5px blueviolet,
+    		0 0 10px blueviolet,
+    		0 0 20px blueviolet,
+    		0 0 40px blueviolet;
 		}
 
 		
 		li {
-			font-size:1.5rem;
+			font-size:1.45rem;
 			font-weight: 400;
-			margin-bottom:1rem
+			margin-bottom:1.4rem;
+			color: rgb(101, 81, 119);
+			 text-shadow:
+    		0 0 8px rgb(142, 134, 144),
+    		0 0 10px rgb(225, 218, 233),
+    		0 0 20px rgb(197, 190, 205),
+    		0 0 40px rgb(131, 0, 254);
+
 		}
-		span{
-			text-align: right;
+		li:hover {
+			font-size:1.6rem;
+			transition: font-size 0.4s ease;
+			
+			color: whitesmoke;
+			 text-shadow:
+    		0 0 5px white,
+    		0 0 10px white,
+    		0 0 20px white,
+    		0 0 40px white;
 		}
+		/* h1:hover {
+			transition: font-size 0.4s ease;
+			
+			color: whitesmoke;
+			 text-shadow:
+    		0 0 5px white,
+    		0 0 10px white,
+    		0 0 20px white,
+    		0 0 40px white;
+			transition: text-shadow 0.4s ease;
+		}
+		 */
+@keyframes colorLoop {
+  0% {
+    color: rgb(163, 74, 246);
+			 text-shadow:
+    		0 0 5px rgb(174, 92, 251),
+    		0 0 10px rgb(160, 74, 239),
+    		0 0 20px rgb(160, 74, 239),
+    		0 0 40px rgb(160, 74, 239);
+  }
+
+  50% {
+    color: lime;
+			 text-shadow:
+    		0 0 5px lime,
+    		0 0 10px lime,
+    		0 0 20px lime,
+    		0 0 40px lime;
+  }
+
+
+  100% {
+    color: rgb(163, 74, 246);
+			 text-shadow:
+    		0 0 5px rgb(163, 74, 246),
+    		0 0 10px  rgb(163, 74, 246),
+    		0 0 20px rgb(163, 74, 246),
+    		0 0 40px rgb(163, 74, 246);
+  }
+}
 
 	</style>
 
