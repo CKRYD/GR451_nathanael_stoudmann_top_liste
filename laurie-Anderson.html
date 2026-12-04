@@ -17,7 +17,7 @@
 			place-items: center;
 		}
 		h1:hover {
-			animation: fontchange 0.3s linear infinite;
+			animation: fontchange 0.5s linear infinite;
 		}
 		
 		table { 
@@ -32,6 +32,13 @@
 .bloc {
   flex: 1; 
   
+}
+
+body:has(h1:hover) .bloc {
+    
+	animation: mouvement 0.5s ease-in-out infinite alternate;
+	
+	
 }
 
 @keyframes fontchange {
@@ -58,7 +65,19 @@
 		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 	}
 }
+@keyframes mouvement {
+    0% {
+        transform: translateX(0px);
+    }
 
+    50% {
+        transform: translateY(-100px);
+    }
+
+    100% {
+        transform: translateY(500px);
+    }
+}
 
 	</style>
 </head>
