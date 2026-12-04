@@ -1,4 +1,4 @@
-#navbar{
+#navigationbarre{
 border: 3px solid rgba(0, 0, 0, 0);
 padding: 14px;
 border-radius: 50px;
@@ -14,13 +14,13 @@ font-style: normal;
 
 }
 
-#navbar a{
+#navigationbarre a{
 	color:rgba(255, 254, 254, 0.995);
 	text-decoration: none;
 	
 }
 
-#navbar a:hover{
+#navigationbarre a:hover{
 	/* background: black; */
 	
 	font-style:italic;
