@@ -6,132 +6,91 @@
 	<title>Document</title>
 	<link rel="stylesheet" href="style.css">
 	<link rel="cooper-font/cooper-font.css">
+	<link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=BBH+Bogle&family=BBH+Hegarty&family=Rubik+Mono+One&family=Strichpunkt+Sans:wght@400..900&display=swap" rel="stylesheet">
 	<style>
-		body { 
-			padding-top: 6rem;
-			max-width: 16rem;
-			margin:auto;
-			max-width: 960px;
-			padding: 20px;
-			font-family:"cooper-font",sans-serif;
-			place-items: center;
+		*, body {
+			margin:0;
+			padding:0;
+			box-sizing: border-box;
+			font-family: "Rubik Mono One", monospace;
+  			font-weight: 400;
+  			font-style: normal;
+			
+			
 		}
-		h1:hover {
-			animation: fontchange 0.5s linear infinite;
+		body{
+			color:white;
+			font-size:4.9vw;
 		}
-		
-		table { 
-			margin-top: 3rem;
-			line-height: 1.6rem;
+		section, #fixed{
+			
+			min-height: 100vh;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
 		}
-.conteneur {
-  display: flex;
-  gap: 60px; 
-}
 
-.bloc {
-  flex: 1; 
-  
-}
+		#fixed{
+			
+			position: fixed;
+			top:0; left:0;
+			width: 100%;
+			justify-content: space-between;
+			padding: 14vh;
+		}
+		section:nth-of-type(1){
+			color:rgb(252, 11, 87);
+			background-color: black;
+		}
+		section:nth-of-type(2){
+			color: aquamarine;
+			background-color: black;
+		}
+		section:nth-of-type(3){
+			color:violet;
+			background: black
+		}
+		section:nth-of-type(4){
+			color: greenyellow;
+			background: black;
+		}
+		/* section:nth-of-type(5){
+			color: orangered;
+			background: black;
+		} */
+		section:nth-of-type(5){
+			background: url("stupid.png");
+			background-size:cover;
+			background-position:center;
+			color: #FFF0;
+			
+			
+		}
 
-body:has(h1:hover) .bloc {
-    
-	animation: mouvement 0.5s ease-in-out infinite alternate;
-}
+		html{ scroll-snap-type: y mandatory; }
+		section{ scroll-snap-align: center; }
 
 
-@keyframes fontchange {
-	0% {
-		color: blue;
-		font-family: 'Times New Roman', Times, serif;
-	}
-
-	33% {
-		transform: rotate(-10deg);
-		font-size: 40px;
-		font-style: italic;
-		font-family:"cooper-font",sans-serif;
-	}
-
-	66% {
-		color: rgb(255, 0, 0);
-		font-size: 40px;
-		font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-	}
-
-	100% {
-		transform: rotate(10deg);
-		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-	}
-}
-@keyframes mouvement {
-    0% {
-        transform: translateX(0px);
-    }
-
-    50% {
-        transform: translateY(-100px);
-    }
-
-    100% {
-        transform: translateY(500px);
-    }
-}
 
 	</style>
+
 </head>
 <body>
-	<div class="conteneur">
-		<h1>
-			Laurie Anderson
-		</h1>
-			<!-- <ul>
-				<li>Is it 	<b>complicated</b> 	enough? </li>
-				<li>Is it 	<b>simple</b> 		enough? </li>
-				<li>Is it 	<b>beautiful</b> 		enough? </li>
-				<li>Is it 	<b>stupid </b>		enough? </li>
-			</ul> -->
 
-
-
-		
-		<table>
-		<tr>
-			<td>Is it <b>complicated</b>  </td>
-		</tr>
-		<tr>
-			<td>Is it <b>simple</b>  </td>
-		</tr>
-		<tr>
-			<td>Is it <b>beautiful</b>   </td>
-		</tr>
-		<tr>
-			<td>Is it <b>stupid </b> </td>
-		</tr>
-		
-		</table>
+	<div id="fixed">
+		<h1>Is it</h1>
+		<h1>enough?</h1>
 		
 	</div>
-	<div class="bloc">
-		
-		<table>
-			<tr>
-				<td>enough?</td>
-			</tr>
-			<tr>
-				<td>enough?</td>
-			</tr>
-			<tr>
-				<td>enough?</td>
-			</tr>
-			<tr>
-				<td>enough?</td>
-			</tr>
-		</table>
-    
+	
+	<section><h1>complicated</h1></section>
+	<section><h1>simple</h1></section>
+	<section><h1>crazy</h1></section>
+	<section><h1>beautiful</h1></section>
+	<section><h1>stupid</h1></section>
 
-	</div>
-	<div>
+	
 
 		<link rel="stylesheet" href="navigationbarre.css">
  
