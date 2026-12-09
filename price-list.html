@@ -5,25 +5,55 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title><price-list></price-list></title>
 	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=BBH+Bogle&family=BBH+Hegarty&family=Rubik+Mono+One&family=Strichpunkt+Sans:wght@400..900&display=swap" rel="stylesheet">
 
 </head>
 <body>
 	<style>
 		body {
-	font-family:Arial, Helvetica, sans-serif;
-    
-    min-height: calc(100vh - 40px);
-    border: 12px solid rgb(115, 114, 114);
-    box-sizing: content-box;
+	font-family: "BBH Bartle", sans-serif;
+  	font-weight: 400;
+  	font-style: normal;
+	font-size:15px;
+    display: flex;
+    justify-content: center; /* Centre horizontalement */
+    align-items: center;     /* Centre verticalement */
+    min-height: 100vh;
+    margin: 0;
+	background:black;
+
+	border-left: 2px solid white;
+    border-right: 2px solid white;
+
+    margin: 0 50px;
+    min-height: 100vh;
+	
 }
 
 h1 {
-	margin-left: 70px;
-	margin-bottom: 30px;
+	color:white;
+	font-size: 22px;
+	transform: rotate(-90deg);
 }
 td {
-	padding: 5px 70px;
-	color:blue;
+	
+	padding: 5px 40px;
+	color:rgb(255, 18, 105);
+}
+
+table{
+	padding:0px;
+}
+
+td:last-child {
+    color: rgb(255, 18, 105);
+    transition: color 0.3s ease;
+	transition: transform 0.2s ease;
+}
+
+td:last-child:hover {
+    color: white;
+	transform: translateX(5px);
 }
 
 	</style>
