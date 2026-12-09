@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="cooper-font/cooper-font.css">
+	<style>
+		body { 
+			padding-top: 6rem;
+			max-width: 16rem;
+			margin:auto;
+			max-width: 960px;
+			padding: 20px;
+			font-family:"cooper-font",sans-serif;
+			place-items: center;
+		}
+		h1:hover {
+			animation: fontchange 0.5s linear infinite;
+		}
+		
+		table { 
+			margin-top: 3rem;
+			line-height: 1.6rem;
+		}
+.conteneur {
+  display: flex;
+  gap: 60px; 
+}
+
+.bloc {
+  flex: 1; 
+  
+}
+
+body:has(h1:hover) .bloc {
+    
+	animation: mouvement 0.5s ease-in-out infinite alternate;
+}
+
+
+@keyframes fontchange {
+	0% {
+		color: blue;
+		font-family: 'Times New Roman', Times, serif;
+	}
+
+	33% {
+		transform: rotate(-10deg);
+		font-size: 40px;
+		font-style: italic;
+		font-family:"cooper-font",sans-serif;
+	}
+
+	66% {
+		color: rgb(255, 0, 0);
+		font-size: 40px;
+		font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+	}
+
+	100% {
+		transform: rotate(10deg);
+		font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	}
+}
+@keyframes mouvement {
+    0% {
+        transform: translateX(0px);
+    }
+
+    50% {
+        transform: translateY(-100px);
+    }
+
+    100% {
+        transform: translateY(500px);
+    }
+}
+
+	</style>
+</head>
+<body>
+	<div class="conteneur">
+		<h1>
+			Laurie Anderson
+		</h1>
+			<!-- <ul>
+				<li>Is it 	<b>complicated</b> 	enough? </li>
+				<li>Is it 	<b>simple</b> 		enough? </li>
+				<li>Is it 	<b>beautiful</b> 		enough? </li>
+				<li>Is it 	<b>stupid </b>		enough? </li>
+			</ul> -->
+
+
+
+		
+		<table>
+		<tr>
+			<td>Is it <b>complicated</b>  </td>
+		</tr>
+		<tr>
+			<td>Is it <b>simple</b>  </td>
+		</tr>
+		<tr>
+			<td>Is it <b>beautiful</b>   </td>
+		</tr>
+		<tr>
+			<td>Is it <b>stupid </b> </td>
+		</tr>
+		
+		</table>
+		
+	</div>
+	<div class="bloc">
+		
+		<table>
+			<tr>
+				<td>enough?</td>
+			</tr>
+			<tr>
+				<td>enough?</td>
+			</tr>
+			<tr>
+				<td>enough?</td>
+			</tr>
+			<tr>
+				<td>enough?</td>
+			</tr>
+		</table>
+    
+
+	</div>
+	<div>
+
+		<link rel="stylesheet" href="navigationbarre.css">
+ 
+    <div id="navigationbarre">
+
+    <a href="how-to-work-better.html">prev</a>
+    <a href="index.html">home</a>
+	<a href="Dieter Rams.html">next</a>
+
+	</div>
+</body>
+</html>
