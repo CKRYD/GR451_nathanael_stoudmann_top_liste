@@ -15,21 +15,36 @@
 		
 	}
 	body{
-		min-height: calc(100vh - 40px);
-    border: 12px solid rgb(0, 0, 0);
-	
-		background: chartreuse;
-		font-family:"cooper-font",sans-serif;
+	min-height: calc(100vh - 40px);
+    border: 120px solid rgb(0, 0, 0);
+	border-top: 0px solid black;
+	border-bottom: 0px solid black;
+	background: chartreuse;
+	font-family:"cooper-font",sans-serif;
     display: flex;
     justify-content: center; /* Centre horizontalement */
     align-items: center;     /* Centre verticalement */
     margin: 0;
 	flex-direction: column;
+	overflow-y: hidden;
+	overflow-x: hidden;
+	transition: border 0.2s ease-in-out;
 	}
+
+	body:has(h1:hover) {
+    border: 110px solid rgb(0, 0, 0);
+}
 
 	h1 {
 		font-size:80px;
 		margin-bottom: 4rem;
+		color:black;
+		align-self: center;
+		transition: color, font-size 0.2s ease-in-out;
+	}
+	h1:hover {
+		color:white;
+		font-size:78px;
 	}
 
 	li {
@@ -41,22 +56,30 @@
 a {
     text-decoration: none;
     color: black;
+	align-self: center;
 }
 a:hover {
-	color:whitesmoke;
+	color:greenyellow;
 	text-shadow: 0 0 13px white;
 }
 section {
-			outline:solid 1px black;
+			outline:solid 1px white;
+			background-color: white;
 			min-height: 6vh;
-			width: 600%;
-    	
-		
+			min-width:  100vw;
+			margin:1rem;
+			padding-top: 1rem;
+			transition: min-height 0.2s ease-in-out;
 			
-	
-			
+			align-self: center;
+			text-align: center;
 			
 		}	
+
+		section:hover {
+			min-height: 4vh;
+			
+		}
 
 </style>
 
@@ -82,6 +105,11 @@ section {
 	<li>
 		<section><a href="Dieter Rams.html">
 			Dieter Rams
+		</a></section>
+	</li>
+	<li>
+		<section><a href="5-best-races-of-cats.html">
+			My list of the 5 best races of Cats in the World 
 		</a></section>
 	</li>
 </ul>
