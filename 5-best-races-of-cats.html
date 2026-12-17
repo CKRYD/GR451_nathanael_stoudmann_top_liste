@@ -8,6 +8,8 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
+
+	<script src="https://unpkg.com/cursor-effects@latest/dist/browser.js"></script>
 	
 </head>
 <style>
@@ -19,61 +21,39 @@
 		
 	}
 html{ 
-			scroll-snap-type: y mandatory;
-		 	scroll-behavior: smooth; 
+		scroll-snap-type: y mandatory;
+			scroll-behavior: smooth; 
 		}
 
-section{ scroll-snap-align: center; 
+section{ 
+		scroll-snap-align: center; 
 		animation: textScale linear both;
     	animation-timeline: view();
 		animation-range: entry 20% exit 80%;
 		animation-timing-function: ease-in-out;
 		}
-		section{
-			
+section{
 			min-height: 100vh;
 			display: flex;
 			flex-direction: column;
 			justify-content: center;
 			align-items: left;
 		}
-		section:nth-of-type(1){
-			background: url("chat bengale.avif");
-			background-size:cover;
-			background-position:center;
-			color: white;
-		}
-		section:nth-of-type(2){
-			background: url("chat écaille tortue.webp");
-			background-size:cover;
-			background-position:center;
-			color: white;
-		}
-		section:nth-of-type(3){
-			background: url("main coone.png");
-			background-size:cover;
-			background-position:center;
-			color: white;
-		}
-		section:nth-of-type(4){
-			background: url("chat. mochde.jpg");
-			background-size:cover;
-			background-position:center;
-			color: white;
-		}
-		section:nth-of-type(5){
-			background: url("chat persan.webp");
-			background-size:cover;
-			background-position:center;
-			color: white;
-		}
-		section.intro {
+		
+section.intro {
     background: black;
 	color:white;
 }
+h1{
+	transition: all 0.3s ease-in-out;
+}
 h1:hover {
     letter-spacing: 5px;
-	transition: letter-spacing 0.3s ease-in-out;
+	text-shadow: 0 0 30px rgb(43, 223, 226)
+}
+section a {
+    color: inherit;
+    text-decoration: none;
 }
 		
 
@@ -98,11 +78,28 @@ h1:hover {
         opacity: 0;
     }
 }
-
+#navigationbarre {
+    position: fixed;
+    z-index: 99999;
+    pointer-events: auto;
+}
 
 
 
 </style>
+
+<!-- cursor effect -->
+<script>
+    window.addEventListener("load", () => {
+        new cursoreffects.rainbowCursor({
+            length: 10,
+            colors: ["red", "orange", "yellow", "green", "blue", "purple"],
+            size: 5
+        });
+    });
+</script>
+<!-- fin cursor effect -->
+
 <body>
 	<div>
 	<section class="intro">
@@ -119,11 +116,35 @@ h1:hover {
 </div>
 
 <div>
-	<section><h1>bengale</h1></section>
-	<section><h1>écaille de tortue</h1></section>
-	<section><h1>maincoon</h1></section>
-	<section><h1>sphynx</h1></section>
-	<section><h1>persan</h1></section>
+	<section>
+    <a href="https://en.wikipedia.org/wiki/Bengal_cat" target="_blank">
+        <h1>bengale</h1>
+    </a>
+</section>
+
+<section>
+    <a href="https://en.wikipedia.org/wiki/Tortoiseshell_cat" target="_blank">
+        <h1>écaille de tortue</h1>
+    </a>
+</section>
+
+<section>
+    <a href="https://en.wikipedia.org/wiki/Maine_Coon" target="_blank">
+        <h1>maincoon</h1>
+    </a>
+</section>
+
+<section>
+    <a href="https://en.wikipedia.org/wiki/Sphynx_cat" target="_blank">
+        <h1>sphynx</h1>
+    </a>
+</section>
+
+<section>
+    <a href="https://en.wikipedia.org/wiki/Persian_cat" target="_blank">
+        <h1>persan</h1>
+    </a>
+</section>
 </div>
 
 </body>
